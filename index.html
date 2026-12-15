@@ -123,8 +123,8 @@
   <section class="tarjeta" id="tarjeta" data-paso="1">
     <div class="progreso"><span></span></div>
 
-    <!-- Logo "G" de Google -->
-    <img class="g" src="assets/google-logo.png" alt="Google" width="40" height="40">
+    <!-- Logo "G"  -->
+    <img class="g" src="assets/test-logo.png" alt="Test" width="40" height="40">
 
     <div class="cuerpo">
       <!-- Columna izquierda -->
@@ -246,7 +246,7 @@
   const regexCorreo = /^[^\s@]+@[^\s@]+\.[^\s@]+$|^\+?\d{7,15}$/;
   const esperar = ms => new Promise(r => setTimeout(r, ms));
 
-  // Muestra la barra de carga un momento, como hace Google al pulsar "Siguiente"
+  // Muestra la barra de carga un momento, como hace  al pulsar "Siguiente"
   async function cargar(ms = 700) {
     tarjeta.classList.add('cargando');
     await esperar(ms);
